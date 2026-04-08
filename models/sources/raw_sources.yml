@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: INSURANCE_DB
+    schema: RAW
+    tables:
+      - name: raw_policy
+      - name: raw_claim
+    
